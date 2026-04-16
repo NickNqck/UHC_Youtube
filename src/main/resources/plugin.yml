@@ -1,0 +1,6 @@
+name: UHC_Youtube
+version: '${version}'
+main: fr.nicknqck.uhc_youtube.UHC_Youtube
+depend: [UHC-Meetup]
+authors: [NickNqck]
+website: dev.lunatix.fr
