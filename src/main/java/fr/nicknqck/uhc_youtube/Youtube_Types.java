@@ -8,7 +8,8 @@ import org.bukkit.inventory.ItemStack;
 
 public enum Youtube_Types implements IRoles<Youtube_Types> {
 
-    NICKNQCK(Youtube_Team.Youtube_team, "ytb", 0, new ItemBuilder(Material.GOLDEN_CARROT).setName("§cNickNqck").toItemStack(), "§bNickNqck")
+    NICKNQCK(Youtube_Team.Youtube_team, "ytb", 0, new ItemBuilder(Material.GOLDEN_CARROT).setName("§cNickNqck").toItemStack(), "§bNickNqck"),
+    Exemple(Youtube_Team.Youtube_team, "ytb", 1, new ItemBuilder(Material.INK_SACK).setDurability(7).setName("§cExemple").toItemStack(), "§bNickNqck")
     ;
 
     private final Youtube_Team team;

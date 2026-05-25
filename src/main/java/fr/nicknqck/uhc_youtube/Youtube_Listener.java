@@ -11,6 +11,8 @@ public class Youtube_Listener implements Listener {
         if (event.getRoleType() instanceof Youtube_Types) {
             if (event.getRoleType().equals(Youtube_Types.NICKNQCK)) {
                 event.setRoleBase(new NickNqck(event.getPlayerUUID()));
+            } else if (event.getRoleType().equals(Youtube_Types.Exemple)) {
+                event.setRoleBase(new Exemple(event.getPlayerUUID()));
             }
         }
     }

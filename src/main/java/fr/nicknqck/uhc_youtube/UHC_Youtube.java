@@ -12,6 +12,7 @@ public final class UHC_Youtube extends JavaPlugin {
         EventUtils.registerEvents(new Youtube_Listener());
         try {
             Main.getInstance().getRoleManager().registerRole(NickNqck.class);
+            Main.getInstance().getRoleManager().registerRole(Exemple.class);
         } catch (Exception e) {
             throw new RuntimeException(e);
         }
